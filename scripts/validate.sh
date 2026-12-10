@@ -15,7 +15,7 @@ python3 quantum_kernel_rag.py > /dev/null
 echo "✓ Quantum kernel state overlap calculation verified."
 
 echo "[3/4] Validating TypeScript Visualizer syntax..."
-npx --yes tsc --noEmit quantum_state_visualizer.ts
+npx --yes -p typescript tsc --skipLibCheck --noEmit quantum_state_visualizer.ts
 echo "✓ TypeScript compilation clean."
 
 echo "[4/4] Validating Kubernetes Manifest..."
